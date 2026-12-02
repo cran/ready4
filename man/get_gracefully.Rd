@@ -27,7 +27,13 @@ get_gracefully(
 Object (an output object of multiple potential types)
 }
 \description{
-get_gracefully() attempts to retrieve objects from the internet but returns NULL and an informative message if there is no internet connection or the specified resource could not be found.
+get_gracefully() attempts to retrieve objects from the
+internet but returns NULL and an informative message if there is no
+internet connection or the specified resource could not be found.
+
+When fn is readRDS, files are first downloaded to a temporary file
+before being read. This approach is more robust for resources hosted
+on services such as GitHub releases.
 }
 \examples{
 \dontshow{if (interactive()) withAutoprint(\{ # examplesIf}

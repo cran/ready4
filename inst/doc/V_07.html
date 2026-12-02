@@ -60,7 +60,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
 { counter-reset: source-line 0; }
@@ -377,16 +377,15 @@ These generics correspond exactly to the “core”, “slot” and “extended�
 commands described in <a href="https://www.ready4-dev.com/docs/tutorials/use-models/authoring-analyses/commands/">another
 article</a>.</p>
 <p>Notably, the <code>ready4</code> package does not associate any core
-or extended methods with the <code>Ready4Module</code> <a href="https://www.ready4-dev.com/docs/tutorials/develop-models/modularity/">template
+or extended methods with the <code>Ready4</code> <a href="https://www.ready4-dev.com/docs/tutorials/develop-models/modularity/">template
 module</a>. Instead, model developers need to decide which core and
 extended generics they associate with the modules they derive from the
-<code>Ready4Module</code> template. This decision is typically made when
+<code>Ready4</code> template. This decision is typically made when
 authoring the methods associated with model modules.</p>
-<p>Currently, the only methods defined for <code>Ready4Module</code> are
-<a href="https://www.ready4-dev.com/docs/tutorials/use-models/authoring-analyses/commands/">slot-methods</a>.
+<p>Currently, the only methods defined for <code>Ready4</code> are <a href="https://www.ready4-dev.com/docs/tutorials/use-models/authoring-analyses/commands/">slot-methods</a>.
 By default, these slot methods are inherited by all modules derived from
-the <code>Ready4Module</code> template. These methods can be itemised
-using the <code>get_methods</code> function.</p>
+the <code>Ready4</code> template. These methods can be itemised using
+the <code>get_methods</code> function.</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" tabindex="-1"></a><span class="fu">get_methods</span>()</span></code></pre></div>
 <pre><code>##  [1] &quot;authorSlot&quot;        &quot;characterizeSlot&quot;  &quot;depictSlot&quot;       
 ##  [4] &quot;enhanceSlot&quot;       &quot;exhibitSlot&quot;       &quot;ingestSlot&quot;       

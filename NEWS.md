@@ -1,3 +1,19 @@
+# ready4 0.2.0
+Added new slotless Ready4 root class.
+
+Ready4Module now extends Ready4 and is retained for backwards compatibility.
+
+Framework methods now dispatch on Ready4.
+
+New development should generally inherit directly from Ready4.
+
+Improved internal slot access infrastructure and documentation.
+
+Fix of bug in package vignette.
+
+# ready4 0.1.20
+This patch makes minor updates to some vignettes and addresses bugs in some of the functions used to help document modelling projects.
+
 # ready4 0.1.19
 
 This patch addresses a CRAN policy violation related to unsuccessful internet requests needing to fail gracefully by updating the get_gracefully function and its calls by other functions as well as updating one of the vignettes. A new S4 class Ready4Project has also been created.

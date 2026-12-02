@@ -284,7 +284,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
 { counter-reset: source-line 0; }
@@ -585,20 +585,21 @@ framework</a>.</p>
 examples of how these commands are used can be ingested from a
 periodically updated database using <code>get_methods_tb</code>. In the
 below example we will search for examples of where that syntax has been
-used by modules from the <a href="https://readyforwhatsnext.org/">readyforwhatsnext model</a>. The
+used by modules from the <a href="https://readyforwhatsnext.com/">readyforwhatsnext model</a>. The
 value supplied to the <code>gh_repo_1L_chr</code> argument specifies the
 repository in which a dataset of readyforwhatsnext module libraries is
 stored.</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">get_methods_tb</span>(<span class="at">gh_repo_1L_chr =</span> <span class="st">&quot;ready4-dev/ready4&quot;</span>)</span></code></pre></div>
+<pre><code>## ⠙ 10 items, page 1 | 6ms</code></pre>
 <div id="core-commands" class="section level3">
 <h3>Core commands</h3>
 <p>A HTML table of <code>ready4</code>’s core commands and examples of
 the use of each command can be displayed using the
 <code>print_methods</code> function, using the
 <code>return_1L_chr = &quot;core&quot;</code> argument.</p>
-<div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" tabindex="-1"></a><span class="fu">print_methods</span>(x,</span>
-<span id="cb3-2"><a href="#cb3-2" tabindex="-1"></a>              <span class="at">return_1L_chr =</span> <span class="st">&quot;core&quot;</span>,</span>
-<span id="cb3-3"><a href="#cb3-3" tabindex="-1"></a>              <span class="at">scroll_width_1L_chr =</span> <span class="st">&quot;100%&quot;</span>) </span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" tabindex="-1"></a><span class="fu">print_methods</span>(x,</span>
+<span id="cb4-2"><a href="#cb4-2" tabindex="-1"></a>              <span class="at">return_1L_chr =</span> <span class="st">&quot;core&quot;</span>,</span>
+<span id="cb4-3"><a href="#cb4-3" tabindex="-1"></a>              <span class="at">scroll_width_1L_chr =</span> <span class="st">&quot;100%&quot;</span>) </span></code></pre></div>
 <div style="border: 1px solid #ddd; padding: 5px; overflow-x: scroll; width:100%; ">
 <table class="table table-hover table-condensed" style="margin-left: auto; margin-right: auto;">
 <thead>
@@ -621,17 +622,9 @@ Examples
 author </a>
 </td>
 <td style="text-align:left;">
-Author and save files
+Create and save reusable artefacts
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/ready4fun/articles/V_01.html" style="     ">5</a>
-,
-<a href="https://ready4-dev.github.io/ready4class/articles/V_01.html" style="     ">6</a>,
-<a href="https://ready4-dev.github.io/ready4pack/articles/V_01.html" style="     ">7</a>
-,
-<a href="https://ready4-dev.github.io/TTU/articles/V_01.html" style="     ">16</a>
-,
-<a href="https://ready4-dev.github.io/specific/articles/V_01.html" style="     ">17</a>
 </td>
 </tr>
 <tr>
@@ -640,8 +633,7 @@ Author and save files
 characterize </a>
 </td>
 <td style="text-align:left;">
-Characterize model module data by generating (tabular) descriptive
-statistics
+Generate descriptive summaries
 </td>
 <td style="text-align:left;">
 </td>
@@ -652,13 +644,17 @@ statistics
 depict </a>
 </td>
 <td style="text-align:left;">
-Depict (plot) features of model module data
+Visualise object features
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html" style="     ">13</a>,
-<a href="https://ready4-dev.github.io/scorz/articles/V_01.html" style="     ">14</a>
+<a href="https://ready4-dev.github.io/ready4use/articles/V_04.html">5</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html">13</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_02.html">14</a>
 ,
-<a href="https://ready4-dev.github.io/scorz/articles/V_02.html" style="     ">15</a>
+<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html">16</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_02.html">18</a>
+,
+<a href="https://ready4-dev.github.io/replica/articles/V_04.html">20</a>
 </td>
 </tr>
 <tr>
@@ -667,9 +663,12 @@ Depict (plot) features of model module data
 enhance </a>
 </td>
 <td style="text-align:left;">
-Enhance a model module by adding new elements
+Extend an object’s structure
 </td>
 <td style="text-align:left;">
+<a href="https://ready4-dev.github.io/replica/articles/V_02.html">18</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_03.html">19</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_04.html">20</a>
 </td>
 </tr>
 <tr>
@@ -678,29 +677,14 @@ Enhance a model module by adding new elements
 exhibit </a>
 </td>
 <td style="text-align:left;">
-Exhibit features of model module data by printing them to the R console
+Display object contents
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/ready4use/articles/V_02.html" style="     ">2</a>
+<a href="https://ready4-dev.github.io/ready4use/articles/V_02.html">3</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html">13</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_02.html">14</a>
 ,
-<a href="https://ready4-dev.github.io/ready4fun/articles/V_01.html" style="     ">5</a>
-,
-<a href="https://ready4-dev.github.io/ready4class/articles/V_01.html" style="     ">6</a>,
-<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html" style="     ">13</a>
-,
-<a href="https://ready4-dev.github.io/scorz/articles/V_01.html" style="     ">14</a>
-,
-<a href="https://ready4-dev.github.io/scorz/articles/V_02.html" style="     ">15</a>
-,
-<a href="https://ready4-dev.github.io/TTU/articles/V_01.html" style="     ">16</a>
-,
-<a href="https://ready4-dev.github.io/specific/articles/V_01.html" style="     ">17</a>
-,
-<a href="https://ready4-dev.github.io/youthu/articles/V_01.html" style="     ">18</a>
-,
-<a href="https://ready4-dev.github.io/costly/articles/V_01.html" style="     ">19</a>
-,
-<a href="https://ready4-dev.github.io/costly/articles/V_02.html" style="     ">20</a>
+<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html">16</a>
 </td>
 </tr>
 <tr>
@@ -709,27 +693,20 @@ Exhibit features of model module data by printing them to the R console
 ingest </a>
 </td>
 <td style="text-align:left;">
-Ingest data
+Import external data
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/ready4use/articles/V_01.html" style="     ">1</a>
+<a href="https://ready4-dev.github.io/ready4use/articles/V_01.html">2</a>
 ,
-<a href="https://ready4-dev.github.io/ready4use/articles/V_02.html" style="     ">2</a>
+<a href="https://ready4-dev.github.io/ready4use/articles/V_02.html">3</a>
 ,
-<a href="https://ready4-dev.github.io/ready4use/articles/V_03.html" style="     ">3</a>
+<a href="https://ready4-dev.github.io/ready4use/articles/V_03.html">4</a>
 ,
-<a href="https://ready4-dev.github.io/ready4class/articles/V_01.html" style="     ">6</a>,
-<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html" style="     ">13</a>
+<a href="https://ready4-dev.github.io/ready4use/articles/V_04.html">5</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html">13</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_02.html">14</a>
 ,
-<a href="https://ready4-dev.github.io/scorz/articles/V_01.html" style="     ">14</a>
-,
-<a href="https://ready4-dev.github.io/scorz/articles/V_02.html" style="     ">15</a>
-,
-<a href="https://ready4-dev.github.io/TTU/articles/V_01.html" style="     ">16</a>
-,
-<a href="https://ready4-dev.github.io/specific/articles/V_01.html" style="     ">17</a>
-,
-<a href="https://ready4-dev.github.io/youthu/articles/V_01.html" style="     ">18</a>
+<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html">16</a>
 </td>
 </tr>
 <tr>
@@ -738,12 +715,9 @@ Ingest data
 investigate </a>
 </td>
 <td style="text-align:left;">
-Investigate solutions to an inverse problem
+Investigate inverse problems
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/TTU/articles/V_01.html" style="     ">16</a>
-,
-<a href="https://ready4-dev.github.io/specific/articles/V_01.html" style="     ">17</a>
 </td>
 </tr>
 <tr>
@@ -752,9 +726,10 @@ Investigate solutions to an inverse problem
 manufacture </a>
 </td>
 <td style="text-align:left;">
-Manufacture a new object
+Create a derived object
 </td>
 <td style="text-align:left;">
+<a href="https://ready4-dev.github.io/replica/articles/V_03.html">19</a>
 </td>
 </tr>
 <tr>
@@ -763,11 +738,9 @@ Manufacture a new object
 metamorphose </a>
 </td>
 <td style="text-align:left;">
-Metamorphose a model module to a model module of a different
-(non-inheriting) class
+Transform a Ready4 object into another Ready4 object
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/specific/articles/V_01.html" style="     ">17</a>
 </td>
 </tr>
 <tr>
@@ -776,11 +749,12 @@ Metamorphose a model module to a model module of a different
 procure </a>
 </td>
 <td style="text-align:left;">
-Procure items from a dataset
+Retrieve information from an object
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/ready4fun/articles/V_01.html" style="     ">5</a>,
-<a href="https://ready4-dev.github.io/specific/articles/V_01.html" style="     ">17</a>
+<a href="https://ready4-dev.github.io/replica/articles/V_02.html">18</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_03.html">19</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_04.html">20</a>
 </td>
 </tr>
 <tr>
@@ -789,7 +763,7 @@ Procure items from a dataset
 prognosticate </a>
 </td>
 <td style="text-align:left;">
-Prognosticate (make predictions) by solving a forward problem
+Generate predictions
 </td>
 <td style="text-align:left;">
 </td>
@@ -800,15 +774,13 @@ Prognosticate (make predictions) by solving a forward problem
 ratify </a>
 </td>
 <td style="text-align:left;">
-Ratify that input or output data meet validity criteria
+Validate and reconcile object contents
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html" style="     ">13</a>,
-<a href="https://ready4-dev.github.io/specific/articles/V_01.html" style="     ">17</a>
+<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html">16</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_02.html">18</a>
 ,
-<a href="https://ready4-dev.github.io/costly/articles/V_01.html" style="     ">19</a>
-,
-<a href="https://ready4-dev.github.io/costly/articles/V_02.html" style="     ">20</a>
+<a href="https://ready4-dev.github.io/replica/articles/V_04.html">20</a>
 </td>
 </tr>
 <tr>
@@ -817,7 +789,7 @@ Ratify that input or output data meet validity criteria
 reckon </a>
 </td>
 <td style="text-align:left;">
-Reckon (calculate) a value
+Compute derived quantities
 </td>
 <td style="text-align:left;">
 </td>
@@ -828,25 +800,19 @@ Reckon (calculate) a value
 renew </a>
 </td>
 <td style="text-align:left;">
-Renew (update) values
+Update object contents
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/ready4use/articles/V_01.html" style="     ">1</a>
+<a href="https://ready4-dev.github.io/ready4use/articles/V_01.html">2</a>
 ,
-<a href="https://ready4-dev.github.io/ready4use/articles/V_02.html" style="     ">2</a>
+<a href="https://ready4-dev.github.io/ready4use/articles/V_02.html">3</a>
 ,
-<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html" style="     ">13</a>,
-<a href="https://ready4-dev.github.io/scorz/articles/V_01.html" style="     ">14</a>
+<a href="https://ready4-dev.github.io/ready4use/articles/V_04.html">5</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html">13</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_02.html">14</a>
 ,
-<a href="https://ready4-dev.github.io/scorz/articles/V_02.html" style="     ">15</a>
-,
-<a href="https://ready4-dev.github.io/TTU/articles/V_01.html" style="     ">16</a>
-,
-<a href="https://ready4-dev.github.io/specific/articles/V_01.html" style="     ">17</a>
-,
-<a href="https://ready4-dev.github.io/costly/articles/V_01.html" style="     ">19</a>
-,
-<a href="https://ready4-dev.github.io/costly/articles/V_02.html" style="     ">20</a>
+<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html">16</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_03.html">19</a>
 </td>
 </tr>
 <tr>
@@ -855,17 +821,14 @@ Renew (update) values
 share </a>
 </td>
 <td style="text-align:left;">
-Share data via an online repository
+Share data or outputs
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/ready4use/articles/V_01.html" style="     ">1</a>
+<a href="https://ready4-dev.github.io/ready4use/articles/V_01.html">2</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html">13</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_02.html">14</a>
 ,
-<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html" style="     ">13</a>,
-<a href="https://ready4-dev.github.io/scorz/articles/V_01.html" style="     ">14</a>
-,
-<a href="https://ready4-dev.github.io/scorz/articles/V_02.html" style="     ">15</a>
-,
-<a href="https://ready4-dev.github.io/TTU/articles/V_01.html" style="     ">16</a>
+<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html">16</a>
 </td>
 </tr>
 </tbody>
@@ -891,9 +854,9 @@ will be assigned to the specified slot.</p></li>
 <p>A HTML table of slot commands and relevant examples can be displayed
 using the <code>print_methods</code> function, using the
 <code>return_1L_chr = &quot;slot&quot;</code> argument.</p>
-<div class="sourceCode" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" tabindex="-1"></a><span class="fu">print_methods</span>(x,</span>
-<span id="cb4-2"><a href="#cb4-2" tabindex="-1"></a>              <span class="at">return_1L_chr =</span> <span class="st">&quot;slot&quot;</span>,</span>
-<span id="cb4-3"><a href="#cb4-3" tabindex="-1"></a>              <span class="at">scroll_width_1L_chr =</span> <span class="st">&quot;100%&quot;</span>)</span></code></pre></div>
+<div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" tabindex="-1"></a><span class="fu">print_methods</span>(x,</span>
+<span id="cb5-2"><a href="#cb5-2" tabindex="-1"></a>              <span class="at">return_1L_chr =</span> <span class="st">&quot;slot&quot;</span>,</span>
+<span id="cb5-3"><a href="#cb5-3" tabindex="-1"></a>              <span class="at">scroll_width_1L_chr =</span> <span class="st">&quot;100%&quot;</span>)</span></code></pre></div>
 <div style="border: 1px solid #ddd; padding: 5px; overflow-x: scroll; width:100%; ">
 <table class="table table-hover table-condensed" style="margin-left: auto; margin-right: auto;">
 <thead>
@@ -916,7 +879,7 @@ Examples
 authorSlot </a>
 </td>
 <td style="text-align:left;">
-Apply the author method to a model module slot
+Apply the author method to a specified slot
 </td>
 <td style="text-align:left;">
 </td>
@@ -927,7 +890,7 @@ Apply the author method to a model module slot
 characterizeSlot </a>
 </td>
 <td style="text-align:left;">
-Apply the characterize method to a model module slot
+Apply the characterize method to a specified slot
 </td>
 <td style="text-align:left;">
 </td>
@@ -938,7 +901,7 @@ Apply the characterize method to a model module slot
 depictSlot </a>
 </td>
 <td style="text-align:left;">
-Apply the depict method to a model module slot
+Apply the depict method to a specified slot
 </td>
 <td style="text-align:left;">
 </td>
@@ -949,7 +912,7 @@ Apply the depict method to a model module slot
 enhanceSlot </a>
 </td>
 <td style="text-align:left;">
-Apply the enhance method to a model module slot
+Apply the enhance method to a specified slot
 </td>
 <td style="text-align:left;">
 </td>
@@ -960,15 +923,10 @@ Apply the enhance method to a model module slot
 exhibitSlot </a>
 </td>
 <td style="text-align:left;">
-Apply the exhibit method to a model module slot
+Apply the exhibit method to a specified slot
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html" style="     ">4</a>,
-<a href="https://ready4-dev.github.io/specific/articles/V_01.html" style="     ">17</a>
-,
-<a href="https://ready4-dev.github.io/costly/articles/V_01.html" style="     ">19</a>
-,
-<a href="https://ready4-dev.github.io/costly/articles/V_02.html" style="     ">20</a>
+<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html">1</a>
 </td>
 </tr>
 <tr>
@@ -977,7 +935,7 @@ Apply the exhibit method to a model module slot
 ingestSlot </a>
 </td>
 <td style="text-align:left;">
-Apply the ingest method to a model module slot
+Apply the ingest method to a specified slot
 </td>
 <td style="text-align:left;">
 </td>
@@ -988,7 +946,7 @@ Apply the ingest method to a model module slot
 investigateSlot </a>
 </td>
 <td style="text-align:left;">
-Apply the investigate method to a model module slot
+Apply the investigate method to a specified slot
 </td>
 <td style="text-align:left;">
 </td>
@@ -999,7 +957,7 @@ Apply the investigate method to a model module slot
 manufactureSlot </a>
 </td>
 <td style="text-align:left;">
-Apply the manufacture method to a model module slot
+Apply the manufacture method to a specified slot
 </td>
 <td style="text-align:left;">
 </td>
@@ -1010,7 +968,7 @@ Apply the manufacture method to a model module slot
 metamorphoseSlot </a>
 </td>
 <td style="text-align:left;">
-Apply the metamorphose method to a model module slot
+Apply the metamorphose method to a specified slot
 </td>
 <td style="text-align:left;">
 </td>
@@ -1021,15 +979,12 @@ Apply the metamorphose method to a model module slot
 procureSlot </a>
 </td>
 <td style="text-align:left;">
-Procure (get) data from a slot
+Retrieve the value stored in a specified slot
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html" style="     ">4</a>,
-<a href="https://ready4-dev.github.io/scorz/articles/V_01.html" style="     ">14</a>
-,
-<a href="https://ready4-dev.github.io/TTU/articles/V_01.html" style="     ">16</a>
-,
-<a href="https://ready4-dev.github.io/specific/articles/V_01.html" style="     ">17</a>
+<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html">1</a>,
+<a href="https://ready4-dev.github.io/ready4use/articles/V_04.html">5</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html">13</a>
 </td>
 </tr>
 <tr>
@@ -1038,7 +993,7 @@ Procure (get) data from a slot
 prognosticateSlot </a>
 </td>
 <td style="text-align:left;">
-Apply the prognosticate method to a model module slot
+Apply the prognosticate method to a specified slot
 </td>
 <td style="text-align:left;">
 </td>
@@ -1049,7 +1004,7 @@ Apply the prognosticate method to a model module slot
 ratifySlot </a>
 </td>
 <td style="text-align:left;">
-Apply the ratify method to a model module slot
+Apply the ratify method to a specified slot
 </td>
 <td style="text-align:left;">
 </td>
@@ -1060,7 +1015,7 @@ Apply the ratify method to a model module slot
 reckonSlot </a>
 </td>
 <td style="text-align:left;">
-Apply the reckon method to a model module slot
+Apply the reckon method to a specified slot
 </td>
 <td style="text-align:left;">
 </td>
@@ -1071,17 +1026,12 @@ Apply the reckon method to a model module slot
 renewSlot </a>
 </td>
 <td style="text-align:left;">
-Renew (set) the values of data in a module slot
+Update the value stored in a specified slot
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html" style="     ">4</a>,
-<a href="https://ready4-dev.github.io/scorz/articles/V_01.html" style="     ">14</a>
-,
-<a href="https://ready4-dev.github.io/specific/articles/V_01.html" style="     ">17</a>
-,
-<a href="https://ready4-dev.github.io/costly/articles/V_01.html" style="     ">19</a>
-,
-<a href="https://ready4-dev.github.io/costly/articles/V_02.html" style="     ">20</a>
+<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html">1</a>,
+<a href="https://ready4-dev.github.io/ready4use/articles/V_04.html">5</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html">13</a>
 </td>
 </tr>
 <tr>
@@ -1090,7 +1040,7 @@ Renew (set) the values of data in a module slot
 shareSlot </a>
 </td>
 <td style="text-align:left;">
-Apply the share method to a model module slot
+Apply the share method to a specified slot
 </td>
 <td style="text-align:left;">
 </td>
@@ -1108,10 +1058,10 @@ extension specifying the type of output to be authored by the method. A
 HTML table of the extended generics bundled with <code>ready4</code> can
 be displayed using the <code>print_methods</code> function, using the
 <code>return_1L_chr = &quot;extended&quot;</code> argument.</p>
-<div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" tabindex="-1"></a><span class="fu">print_methods</span>(x,</span>
-<span id="cb5-2"><a href="#cb5-2" tabindex="-1"></a>              <span class="at">exclude_mthds_for_chr =</span> <span class="st">&quot;Ready4Module&quot;</span>,</span>
-<span id="cb5-3"><a href="#cb5-3" tabindex="-1"></a>              <span class="at">return_1L_chr =</span> <span class="st">&quot;extended&quot;</span>,</span>
-<span id="cb5-4"><a href="#cb5-4" tabindex="-1"></a>              <span class="at">scroll_width_1L_chr =</span> <span class="st">&quot;100%&quot;</span>)</span></code></pre></div>
+<div class="sourceCode" id="cb6"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" tabindex="-1"></a><span class="fu">print_methods</span>(x,</span>
+<span id="cb6-2"><a href="#cb6-2" tabindex="-1"></a>              <span class="at">exclude_mthds_for_chr =</span> <span class="st">&quot;Ready4&quot;</span>,</span>
+<span id="cb6-3"><a href="#cb6-3" tabindex="-1"></a>              <span class="at">return_1L_chr =</span> <span class="st">&quot;extended&quot;</span>,</span>
+<span id="cb6-4"><a href="#cb6-4" tabindex="-1"></a>              <span class="at">scroll_width_1L_chr =</span> <span class="st">&quot;100%&quot;</span>)</span></code></pre></div>
 <div style="border: 1px solid #ddd; padding: 5px; overflow-x: scroll; width:100%; ">
 <table class="table table-hover table-condensed" style="margin-left: auto; margin-right: auto;">
 <thead>
@@ -1134,7 +1084,7 @@ Examples
 authorClasses </a>
 </td>
 <td style="text-align:left;">
-Author and document classes
+Create and document classes
 </td>
 <td style="text-align:left;">
 </td>
@@ -1145,11 +1095,10 @@ Author and document classes
 authorData </a>
 </td>
 <td style="text-align:left;">
-Author and document datasets
+Create and document datasets
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html" style="     ">4</a>,
-<a href="https://ready4-dev.github.io/specific/articles/V_01.html" style="     ">17</a>
+<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html">1</a>
 </td>
 </tr>
 <tr>
@@ -1158,7 +1107,7 @@ Author and document datasets
 authorFunctions </a>
 </td>
 <td style="text-align:left;">
-Author and document functions
+Create and document functions
 </td>
 <td style="text-align:left;">
 </td>
@@ -1169,10 +1118,10 @@ Author and document functions
 authorReport </a>
 </td>
 <td style="text-align:left;">
-Author and save a report
+Create reports
 </td>
 <td style="text-align:left;">
-<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html" style="     ">4</a>
+<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html">1</a>
 </td>
 </tr>
 </tbody>

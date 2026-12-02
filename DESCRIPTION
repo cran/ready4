@@ -1,6 +1,6 @@
 Package: ready4
 Title: Develop and Use Modular Health Economic Models
-Version: 0.1.19
+Version: 0.2.0
 Authors@R: c(
     person("Matthew", "Hamilton", , "matthew.hamilton1@monash.edu", role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0000-0001-7407-9194")),
@@ -25,27 +25,27 @@ URL: https://ready4-dev.github.io/ready4/,
         https://www.ready4-dev.com/
 Encoding: UTF-8
 RoxygenNote: 7.3.3
-Collate: 'C4_Ready4Module.R' 'C4_Ready4Private.R' 'C4_Ready4Project.R'
-        'C4_Ready4Public.R' 'fn_add.R' 'fn_bind.R' 'fn_get.R'
-        'fn_make.R' 'fn_print.R' 'fn_remove.R' 'fn_rowbind.R'
-        'fn_transform.R' 'fn_update.R' 'fn_write.R' 'grp_generics.R'
-        'imp_fns.R' 'imp_mthds.R' 'mthd_authorSlot.R'
-        'mthd_characterizeSlot.R' 'mthd_depictSlot.R'
-        'mthd_enhanceSlot.R' 'mthd_exhibitSlot.R' 'mthd_ingestSlot.R'
-        'mthd_investigateSlot.R' 'mthd_manufactureSlot.R'
-        'mthd_metamorphoseSlot.R' 'mthd_procureSlot.R'
-        'mthd_prognosticateSlot.R' 'mthd_ratifySlot.R'
-        'mthd_reckonSlot.R' 'mthd_renewSlot.R' 'mthd_shareSlot.R'
-        'pkg_ready4.R' 'ready4-package.R'
+Collate: 'C4_Ready4.R' 'C4_Ready4Module.R' 'C4_Ready4Private.R'
+        'C4_Ready4Project.R' 'C4_Ready4Public.R' 'fn_add.R' 'fn_bind.R'
+        'fn_get.R' 'fn_make.R' 'fn_print.R' 'fn_remove.R'
+        'fn_rowbind.R' 'fn_transform.R' 'fn_update.R' 'fn_validate.R'
+        'fn_write.R' 'globals.R' 'grp_generics.R' 'imp_fns.R'
+        'imp_mthds.R' 'mthd_authorSlot.R' 'mthd_characterizeSlot.R'
+        'mthd_depictSlot.R' 'mthd_enhanceSlot.R' 'mthd_exhibitSlot.R'
+        'mthd_ingestSlot.R' 'mthd_investigateSlot.R'
+        'mthd_manufactureSlot.R' 'mthd_metamorphoseSlot.R'
+        'mthd_procureSlot.R' 'mthd_prognosticateSlot.R'
+        'mthd_ratifySlot.R' 'mthd_reckonSlot.R' 'mthd_renewSlot.R'
+        'mthd_shareSlot.R' 'pkg_ready4.R' 'ready4-package.R'
 Suggests: devtools, Hmisc, knitr, pkgload, readr, readxl, rmarkdown,
         testthat, usethis, zen4R
 VignetteBuilder: knitr
 Imports: curl, dataverse, dplyr, gh, kableExtra, lifecycle, magrittr,
         methods, piggyback, purrr, rlang, rvest, stats, stringi,
-        stringr, tibble, tidyRSS, tidyselect, tools, utils
+        stringr, tibble, tidyRSS, tidyselect, tools, utils, xml2
 Language: en-AU
 NeedsCompilation: no
-Packaged: 2025-12-10 07:58:48 UTC; mham0053
+Packaged: 2026-12-02 10:44:57 UTC; mham0053
 Author: Matthew Hamilton [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0001-7407-9194>),
   Orygen [cph, fnd],
@@ -54,4 +54,4 @@ Author: Matthew Hamilton [aut, cre, cph] (ORCID:
   Victoria University [fnd]
 Maintainer: Matthew Hamilton <matthew.hamilton1@monash.edu>
 Repository: CRAN
-Date/Publication: 2025-12-10 08:10:09 UTC
+Date/Publication: 2026-12-02 11:10:02 UTC

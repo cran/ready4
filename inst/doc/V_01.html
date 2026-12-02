@@ -60,7 +60,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
 { counter-reset: source-line 0; }
@@ -384,21 +384,28 @@ to work out what methods should be applied to the class.</p></li>
 <p>As we use the term, a “model module” is comprised of both a
 data-structure (an S4 class) and the algorithms (or “methods”) that are
 associated with that data-structure. Model modules can be created from a
-template - the <code>ready4</code> package’s <code>Ready4Module</code>
-class.</p>
-<p>We can create an object (<code>X</code>) from the
-<code>Ready4Module</code> template using the following command.</p>
-<div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" tabindex="-1"></a>X <span class="ot">&lt;-</span> <span class="fu">Ready4Module</span>()</span></code></pre></div>
-<p>However, if we inspect <code>X</code> we can see it is of limited use
-as it contains no data other than an empty element called
-<code>dissemination_1L_chr</code>.</p>
-<div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" tabindex="-1"></a><span class="fu">str</span>(X)</span></code></pre></div>
-<pre><code>## Formal class &#39;Ready4Module&#39; [package &quot;ready4&quot;] with 1 slot
-##   ..@ dissemination_1L_chr: chr NA</code></pre>
-<p>The <code>Ready4Module</code> class is therefore not intended to be
-called directly. Instead, the purpose of <code>Ready4Module</code> is to
-be the parent class of other model modules. Prototype tools for
-authoring modules from this template are described <a href="https://www.ready4-dev.com/docs/tutorials/develop-models/authoring-modules/">here</a>.</p>
+template - the <code>ready4</code> package’s <code>Ready4</code> class.
+<code>Ready4</code> is a virtual class - it cannot be used directly to
+create objects. However, it can be used to create other classes that
+inherit the syntax defined for <code>Ready4</code>.</p>
+<p>In the below example, we create a new inheriting class
+(<code>ExampleClass</code>) from <code>Ready4</code> using the following
+command.</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" tabindex="-1"></a>ExampleClass <span class="ot">&lt;-</span> <span class="fu">setClass</span>(</span>
+<span id="cb2-2"><a href="#cb2-2" tabindex="-1"></a>  <span class="st">&quot;Ready4Object&quot;</span>,</span>
+<span id="cb2-3"><a href="#cb2-3" tabindex="-1"></a>  <span class="at">contains =</span> <span class="st">&quot;Ready4&quot;</span>,</span>
+<span id="cb2-4"><a href="#cb2-4" tabindex="-1"></a>  <span class="at">slots =</span> <span class="fu">c</span>(<span class="at">data =</span> <span class="st">&quot;character&quot;</span>)</span>
+<span id="cb2-5"><a href="#cb2-5" tabindex="-1"></a>)</span></code></pre></div>
+<p>The new class we have created can be used to create objects, for
+example <code>X</code>.</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" tabindex="-1"></a>X <span class="ot">&lt;-</span> <span class="fu">ExampleClass</span>(<span class="at">data =</span> <span class="st">&quot;Some data&quot;</span>)</span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" tabindex="-1"></a>X<span class="sc">@</span>data</span></code></pre></div>
+<pre><code>## [1] &quot;Some data&quot;</code></pre>
+<p>The <code>Ready4</code> class is therefore not intended to be called
+directly. Instead, the purpose of <code>Ready4</code> is to be the
+parent class of model modules developed with the ready4 framework.
+Prototype tools for authoring modules from this template are described
+<a href="https://www.ready4-dev.com/docs/tutorials/develop-models/authoring-modules/">here</a>.</p>
 <div class="card border-primary mb-3" style="max-width: 20rem;">
 <div class="card-header">
 <p><strong>ready4 Concept</strong></p>
@@ -407,8 +414,8 @@ authoring modules from this template are described <a href="https://www.ready4-d
 <div id="module" class="section level4 card-title">
 <h4>Module</h4>
 </div>
-<p>An instance of <code>Ready4Module</code> (or classes that inherit
-from <code>Ready4Module</code>) and its associated methods.</p>
+<p>An instance of <code>Ready4</code> (or classes that inherit from
+<code>Ready4</code>) and its associated methods.</p>
 </div>
 </div>
 </div>

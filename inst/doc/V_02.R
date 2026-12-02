@@ -23,7 +23,7 @@ print_methods(x,
 
 ## -----------------------------------------------------------------------------
 print_methods(x,
-              exclude_mthds_for_chr = "Ready4Module",
+              exclude_mthds_for_chr = "Ready4",
               return_1L_chr = "extended",
               scroll_width_1L_chr = "100%")
 
